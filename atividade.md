@@ -46,11 +46,11 @@ Apesar da disponibilidade de ferramenta digitais, os estabeleciento de delivery 
 | Necessidade | Prioridade | Interesses| Solução atual| Solução proposta |
 | --- | --- | --- | --- | --- |
 | Gerenciar  controle dos gastos  | Alta  | Manter o controle diário de entrada/saída dos dinheiros | Método manual e ineficiente | exercer um gerenciamento mais eficaz com o auxílio de um software.|
-| gerenciar controle dos pedidos    | Alta | Manter o controle dos pedidos para a atendente | Método manual | A atendente poderá ser informada quando os pedidos estiverem prontos e entregues. |
+| gerenciar controle dos pedidos    | Alta | Manter o controle dos pedidos para a atendente | Método manual | A atendente poderá ser informada quando os pedidos estiverem prontos e entregues.|
 
 # 4 Visão geral do produto
 ## 4.1 Perspectiva do Produto
-O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos gastos utilizando um leitor de códigos de barra, existente na hamburgueria. O leitor vai fazer a identificação de cada produtos, dessa forma os donos ficará informado de todos so gastos.
+O sistema irá oferecer uma maneira informatizada e eficiente de controlar a entrada e saída dos gastos utilizando um leitor de códigos de barra, existente na hamburgueria. O leitor vai fazer a identificação de cada produtos, dessa forma os donos ficará informado de todos os gastos.
 
 
 
